@@ -1,7 +1,0 @@
-{
-  "name": "pico2w",
-  "version": "1.0.0",
-  "description": "Raspberry Pi Pico 2 W (RP2350 + CYW43439) with MicroPython and Thonny: pinout rules, flashing, troubleshooting",
-  "author": { "name": "Piotr Kuligowski" },
-  "license": "MIT"
-}
