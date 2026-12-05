@@ -1,6 +1,6 @@
 {
   "name": "raspberry-pi-pico",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Raspberry Pi Pico family with MicroPython and Thonny (Pico 2 W, Pimoroni Pico Plus 2): pinout rules, flashing, troubleshooting",
   "author": { "name": "Piotr Kuligowski" },
   "license": "MIT"
