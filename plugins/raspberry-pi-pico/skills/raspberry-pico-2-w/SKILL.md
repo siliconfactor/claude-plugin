@@ -1,5 +1,5 @@
 ---
-name: pico2w
+name: raspberry-pico-2-w
 description: The user's Raspberry Pi Pico 2 W (RP2350 + CYW43439 wireless) setup with MicroPython and Thonny on Windows. Use whenever the user asks to program, flash, wire, reset, or troubleshoot their Pico / Pico 2 W, or write MicroPython code for it.
 ---
 
