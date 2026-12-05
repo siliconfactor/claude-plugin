@@ -1,0 +1,31 @@
+{
+  "name": "silicon-factor-tools",
+  "owner": {
+    "name": "Silicon Factor"
+  },
+  "metadata": {
+    "description": "Claude Code plugins and skills from Silicon Factor",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "anti-hallucination",
+      "source": "./plugins/anti-hallucination",
+      "description": "Silent self-check against four hallucination patterns, plus the /hallucination-check audit command",
+      "version": "1.0.0",
+      "author": { "name": "Ryan Wilson" },
+      "homepage": "https://github.com/Telos-evals/anti-hallucination",
+      "license": "MIT",
+      "category": "productivity"
+    },
+    {
+      "name": "pico2w",
+      "source": "./plugins/pico2w",
+      "description": "Raspberry Pi Pico 2 W (RP2350 + CYW43439) with MicroPython and Thonny: pinout rules, flashing, troubleshooting",
+      "version": "1.0.0",
+      "author": { "name": "Piotr Kuligowski" },
+      "license": "MIT",
+      "category": "development"
+    }
+  ]
+}

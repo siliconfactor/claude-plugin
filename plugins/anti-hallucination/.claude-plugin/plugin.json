@@ -1,0 +1,9 @@
+{
+  "name": "anti-hallucination",
+  "version": "1.0.0",
+  "description": "Silent self-check against four hallucination patterns, plus the /hallucination-check audit command",
+  "author": { "name": "Ryan Wilson" },
+  "homepage": "https://github.com/Telos-evals/anti-hallucination",
+  "repository": "https://github.com/Telos-evals/anti-hallucination",
+  "license": "MIT"
+}
