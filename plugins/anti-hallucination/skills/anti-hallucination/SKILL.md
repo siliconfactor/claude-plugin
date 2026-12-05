@@ -170,7 +170,7 @@ The inverse-check footer applies the same rule: cite a verbatim quote of paralyt
 3. (Optional, recommended) Append the following to your `~/.claude/CLAUDE.md` to enable the always-on silent self-check:
 
 ```
-Before substantive responses (claims about code/data/state, recommendations,
+Before substantive responses (claims about code/data/state/part numbers, recommendations,
 reversals of prior positions, completion reports), run the anti-hallucination
 self-check from ~/.claude/skills/anti-hallucination/SKILL.md.
 ```
